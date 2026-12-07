@@ -1,0 +1,24 @@
+{
+  "name": "yoloveo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-legacy": "^8.2.4",
+    "terser": "^5.51.4",
+    "vite": "^8.4.1"
+  }
+}

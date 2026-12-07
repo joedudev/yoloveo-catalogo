@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+YoloVeo_Catalogo_v2.html
+procesar-imagenes.js
