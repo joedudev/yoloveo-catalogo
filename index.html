@@ -24,5 +24,124 @@
 	</head>
 	<body
 		class="min-h-screen bg-linen text-walnut font-sans antialiased selection:bg-oak/25 selection:text-walnut"
-	></body>
+	>
+		<!-- Encabezado Editorial Boutique -->
+		<header class="border-t-4 border-oak border-b border-walnut/10 bg-cream/70">
+			<div class="mx-auto max-w-6xl px-4 py-10 text-center sm:px-6 lg:px-8">
+				<p class="text-xs font-medium tracking-[0.25em] text-oak uppercase">
+					Colección Óptica Seleccionada
+				</p>
+				<h1
+					class="mt-2 font-serif text-4xl font-semibold tracking-tight text-walnut sm:text-5xl"
+				>
+					YoloVeo
+				</h1>
+				<p
+					class="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-taupe sm:text-base"
+				>
+					Explora nuestros modelos disponibles y consulta directamente por
+					WhatsApp para recibir atención y entrega personalizada.
+				</p>
+			</div>
+
+			<!-- Barra de Búsqueda y Filtros -->
+			<div class="border-t border-walnut/10 bg-linen/95 backdrop-blur-sm">
+				<div
+					class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8"
+				>
+					<!-- Buscador en tiempo real -->
+					<div class="relative w-full md:max-w-sm">
+						<label for="search-input" class="sr-only"
+							>Buscar aro por marca, modelo o número</label
+						>
+						<svg
+							class="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-taupe"
+							xmlns="http://www.w3.org/2000/svg"
+							fill="none"
+							viewBox="0 0 24 24"
+							stroke-width="1.8"
+							stroke="currentColor"
+							aria-hidden="true"
+						>
+							<path
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								d="m21 21-4.35-4.35m0 0A7.5 7.5 0 1 0 6.05 6.05a7.5 7.5 0 0 0 10.6 10.6Z"
+							/>
+						</svg>
+						<input
+							id="search-input"
+							type="text"
+							placeholder="Buscar marca, modelo o #01..."
+							autocomplete="off"
+							class="w-full rounded-full border border-walnut/15 bg-cream/60 py-2.5 pr-10 pl-10 text-sm text-walnut placeholder:text-taupe/70 transition focus:border-oak focus:bg-white focus:ring-2 focus:ring-oak/20 focus:outline-none"
+						/>
+						<button
+							id="clear-search"
+							type="button"
+							aria-label="Limpiar búsqueda"
+							class="hidden absolute top-1/2 right-3 -translate-y-1/2 rounded-full p-1 text-taupe transition hover:bg-walnut/10 hover:text-walnut"
+						>
+							<svg
+								class="h-3.5 w-3.5"
+								xmlns="http://www.w3.org/2000/svg"
+								viewBox="0 0 20 20"
+								fill="currentColor"
+								aria-hidden="true"
+							>
+								<path
+									d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22Z"
+								/>
+							</svg>
+						</button>
+					</div>
+
+					<!-- Botones de Filtro + Contador -->
+					<div
+						class="flex flex-wrap items-center justify-between gap-3 md:justify-end"
+					>
+						<div
+							id="filter-buttons"
+							class="flex flex-wrap items-center gap-2"
+							role="group"
+							aria-label="Filtrar aros"
+						>
+							<button
+								type="button"
+								data-filter="all"
+								aria-pressed="true"
+								class="filter-btn active rounded-full border border-walnut bg-walnut px-4 py-1.5 text-xs font-medium text-linen transition"
+							>
+								Todos
+							</button>
+							<button
+								type="button"
+								data-filter="regular"
+								aria-pressed="false"
+								class="filter-btn rounded-full border border-walnut/20 bg-cream/60 px-4 py-1.5 text-xs font-medium text-walnut transition hover:border-oak hover:text-oak"
+							>
+								Colección Q525
+							</button>
+							<button
+								type="button"
+								data-filter="especial"
+								aria-pressed="false"
+								class="filter-btn rounded-full border border-walnut/20 bg-cream/60 px-4 py-1.5 text-xs font-medium text-walnut transition hover:border-oak hover:text-oak"
+							>
+								Edición Especial
+							</button>
+						</div>
+
+						<span
+							id="results-count"
+							class="text-xs font-medium text-taupe"
+							aria-live="polite"
+						>
+							Cargando catálogo...
+						</span>
+					</div>
+				</div>
+			</div>
+		</header>
+	</body>
 </html>
