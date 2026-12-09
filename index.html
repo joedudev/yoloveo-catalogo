@@ -177,105 +177,132 @@
 			</div>
 		</main>
 		<!-- Modal / Lightbox de Producto Ampliado -->
-  <div
-    id="product-modal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modal-brand"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-walnut/80 p-4 backdrop-blur-sm transition-opacity duration-200"
-  >
-    <div
-      id="modal-card"
-      class="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-oak/30 bg-linen shadow-2xl"
-    >
-      <!-- Botón Cerrar -->
-      <button
-        id="close-modal"
-        type="button"
-        aria-label="Cerrar vista ampliada"
-        class="absolute top-3 right-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-walnut/15 bg-linen/90 text-walnut shadow-sm transition hover:bg-walnut hover:text-linen"
-      >
-        <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-          <path d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22Z" />
-        </svg>
-      </button>
+		<div
+			id="product-modal"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="modal-brand"
+			class="fixed inset-0 z-50 hidden items-center justify-center bg-walnut/80 p-4 backdrop-blur-sm transition-opacity duration-200"
+		>
+			<div
+				id="modal-card"
+				class="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-oak/30 bg-linen shadow-2xl"
+			>
+				<!-- Botón Cerrar -->
+				<button
+					id="close-modal"
+					type="button"
+					aria-label="Cerrar vista ampliada"
+					class="absolute top-3 right-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-walnut/15 bg-linen/90 text-walnut shadow-sm transition hover:bg-walnut hover:text-linen"
+				>
+					<svg
+						class="h-4 w-4"
+						xmlns="http://www.w3.org/2000/svg"
+						viewBox="0 0 20 20"
+						fill="currentColor"
+						aria-hidden="true"
+					>
+						<path
+							d="M6.28 5.22a.75.75 0 0 0-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 1 0 1.06 1.06L10 11.06l3.72 3.72a.75.75 0 1 0 1.06-1.06L11.06 10l3.72-3.72a.75.75 0 0 0-1.06-1.06L10 8.94 6.28 5.22Z"
+						/>
+					</svg>
+				</button>
 
-      <!-- Imagen Ampliada -->
-      <div class="flex items-center justify-center border-b border-walnut/10 bg-white p-6 sm:p-8">
-        <img
-          id="modal-image"
-          src=""
-          alt=""
-          class="max-h-[52vh] w-auto object-contain"
-        />
-      </div>
+				<!-- Imagen Ampliada -->
+				<div
+					class="flex items-center justify-center border-b border-walnut/10 bg-white p-6 sm:p-8"
+				>
+					<img
+						id="modal-image"
+						src=""
+						alt=""
+						class="max-h-[52vh] w-auto object-contain"
+					/>
+				</div>
 
-      <!-- Detalles del Aro y CTA WhatsApp -->
-      <div class="p-6 sm:p-8">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <span id="modal-id" class="text-xs font-semibold tracking-widest text-oak uppercase">
-            Aro #00
-          </span>
-          <span
-            id="modal-badge"
-            class="hidden rounded-full border border-oak/40 bg-oak/15 px-3 py-0.5 text-[11px] font-medium text-walnut"
-          >
-            Edición Especial
-          </span>
-        </div>
+				<!-- Detalles del Aro y CTA WhatsApp -->
+				<div class="p-6 sm:p-8">
+					<div class="flex flex-wrap items-center justify-between gap-2">
+						<span
+							id="modal-id"
+							class="text-xs font-semibold tracking-widest text-oak uppercase"
+						>
+							Aro #00
+						</span>
+						<span
+							id="modal-badge"
+							class="hidden rounded-full border border-oak/40 bg-oak/15 px-3 py-0.5 text-[11px] font-medium text-walnut"
+						>
+							Edición Especial
+						</span>
+					</div>
 
-        <h2 id="modal-brand" class="mt-2 font-serif text-2xl font-semibold text-walnut sm:text-3xl">
-          Marca del Aro
-        </h2>
-        <p id="modal-model" class="mt-0.5 text-sm font-medium text-taupe"></p>
-        <p id="modal-description" class="mt-3 text-sm leading-relaxed text-walnut/85"></p>
+					<h2
+						id="modal-brand"
+						class="mt-2 font-serif text-2xl font-semibold text-walnut sm:text-3xl"
+					>
+						Marca del Aro
+					</h2>
+					<p id="modal-model" class="mt-0.5 text-sm font-medium text-taupe"></p>
+					<p
+						id="modal-description"
+						class="mt-3 text-sm leading-relaxed text-walnut/85"
+					></p>
 
-        <div class="mt-6 flex flex-col gap-4 border-t border-walnut/10 pt-5 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <span class="block text-[11px] tracking-wider text-taupe uppercase">Precio</span>
-            <p id="modal-price" class="font-serif text-2xl font-semibold text-walnut">
-              Q 525
-            </p>
-          </div>
+					<div
+						class="mt-6 flex flex-col gap-4 border-t border-walnut/10 pt-5 sm:flex-row sm:items-center sm:justify-between"
+					>
+						<div>
+							<span
+								class="block text-[11px] tracking-wider text-taupe uppercase"
+								>Precio</span
+							>
+							<p
+								id="modal-price"
+								class="font-serif text-2xl font-semibold text-walnut"
+							>
+								Q 525
+							</p>
+						</div>
 
-          <a
-            id="modal-whatsapp-btn"
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 rounded-full bg-walnut px-6 py-3 text-sm font-medium text-linen shadow-sm transition hover:bg-oak"
-          >
-            <span>Consultar este aro por WhatsApp</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
+						<a
+							id="modal-whatsapp-btn"
+							href="#"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="inline-flex items-center justify-center gap-2 rounded-full bg-walnut px-6 py-3 text-sm font-medium text-linen shadow-sm transition hover:bg-oak"
+						>
+							<span>Consultar este aro por WhatsApp</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
 
-  <!-- Pie de Página -->
-  <footer class="mt-12 border-t border-walnut/10 bg-cream/60">
-    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
-      <div>
-        <p class="font-serif text-lg font-semibold text-walnut">YoloVeo</p>
-        <p class="mt-1 text-xs text-taupe">
-          Catálogo privado · Atención y entrega personal previa coordinación.
-        </p>
-      </div>
-      <a
-        id="footer-whatsapp-link"
-        href="#"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="rounded-full border border-walnut/20 bg-linen px-5 py-2 text-xs font-medium text-walnut transition hover:border-oak hover:text-oak"
-      >
-        Contactar por WhatsApp
-      </a>
-    </div>
-  </footer>
+		<!-- Pie de Página -->
+		<footer class="mt-12 border-t border-walnut/10 bg-cream/60">
+			<div
+				class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8"
+			>
+				<div>
+					<p class="font-serif text-lg font-semibold text-walnut">YoloVeo</p>
+					<p class="mt-1 text-xs text-taupe">
+						Catálogo privado · Atención y entrega personal previa coordinación.
+					</p>
+				</div>
+				<a
+					id="footer-whatsapp-link"
+					href="#"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="rounded-full border border-walnut/20 bg-linen px-5 py-2 text-xs font-medium text-walnut transition hover:border-oak hover:text-oak"
+				>
+					Contactar por WhatsApp
+				</a>
+			</div>
+		</footer>
 
-  <!-- Punto de entrada JS para Vite -->
-  <script type="module" src="/src/js/app.js"></script>
-</body>
-</html>
+		<!-- Punto de entrada JS para Vite -->
+		<script type="module" src="/src/js/app.js"></script>
 	</body>
 </html>
