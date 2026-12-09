@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+@theme {
+	/* Paleta Editorial: Madera Cálida, Crema y Luz */
+	--color-linen: #f7f3ee;
+	--color-cream: #efe7dc;
+	--color-oak: #a67246;
+	--color-walnut: #2b1e19;
+	--color-taupe: #6d5d53;
+
+	/* Jerarquía Tipográfica (Google Fonts) */
+	--font-serif:
+		"Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+	--font-sans:
+		"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+	body {
+		background-color: var(--color-linen);
+		color: var(--color-walnut);
+	}
+}
+
+@layer components {
+	/* Estado activo reutilizable para filters.js */
+	.filter-btn.active {
+		border-color: var(--color-walnut);
+		background-color: var(--color-walnut);
+		color: var(--color-linen);
+	}
+}
