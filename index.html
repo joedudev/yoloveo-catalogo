@@ -143,5 +143,38 @@
 				</div>
 			</div>
 		</header>
+		<!-- Catálogo Principal -->
+		<main
+			id="catalog-section"
+			class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8"
+		>
+			<!-- Grid donde app.js inyectará las tarjetas desde catalogo.json -->
+			<div
+				id="catalog-grid"
+				class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:gap-8"
+				aria-live="polite"
+			></div>
+
+			<!-- Estado vacío cuando la búsqueda o filtro no tiene resultados -->
+			<div
+				id="empty-state"
+				class="hidden rounded-2xl border border-walnut/10 bg-cream/70 px-6 py-16 text-center"
+			>
+				<p class="font-serif text-2xl font-medium text-walnut">
+					No encontramos aros con ese criterio
+				</p>
+				<p class="mx-auto mt-2 max-w-md text-sm text-taupe">
+					Intenta buscar por otra marca, número de modelo o limpia los filtros
+					activos para ver toda la colección.
+				</p>
+				<button
+					id="reset-filters-btn"
+					type="button"
+					class="mt-6 inline-flex items-center justify-center rounded-full border border-oak bg-oak px-6 py-2.5 text-xs font-medium tracking-wide text-linen uppercase transition hover:bg-walnut hover:border-walnut"
+				>
+					Ver todos los aros
+				</button>
+			</div>
+		</main>
 	</body>
 </html>
