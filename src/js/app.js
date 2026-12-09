@@ -90,7 +90,7 @@ function createCardHTML(aro, contactName, contactPhone) {
       class="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border ${cardBorder} bg-cream/60 shadow-xs transition duration-300 hover:-translate-y-1 hover:border-oak/60 hover:bg-cream hover:shadow-md focus:ring-2 focus:ring-oak/40 focus:outline-none"
     >
       <!-- Contenedor de fotografía -->
-      <div class="relative flex aspect-[4/3] items-center justify-center overflow-hidden border-b border-walnut/10 bg-white p-5">
+      <<div class="relative flex aspect-[4/3] items-center justify-center overflow-hidden border-b border-walnut/10 bg-linen/60 p-3.5">
         <span class="absolute top-3 left-3 rounded-full bg-linen/95 px-2.5 py-1 text-[11px] font-semibold tracking-wider text-walnut border border-walnut/10">
           #${escapeHTML(aro.id)}
         </span>
@@ -106,7 +106,7 @@ function createCardHTML(aro, contactName, contactPhone) {
           alt="Aro #${escapeHTML(aro.id)} ${escapeHTML(aro.marca)}"
           loading="lazy"
           decoding="async"
-          class="h-full w-full object-contain transition duration-500 group-hover:scale-105"
+          class="h-full w-full rounded-xl bg-white object-contain p-2 shadow-xs transition duration-500 group-hover:scale-105"
         />
         <span class="pointer-events-none absolute right-3 bottom-2.5 rounded-full bg-walnut/85 px-2.5 py-1 text-[11px] font-medium text-linen opacity-0 transition duration-200 group-hover:opacity-100">
           Ampliar foto
