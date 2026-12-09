@@ -6,7 +6,7 @@
 ![JavaScript](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
-<!-- > **Live Production Preview:** -->
+> **Live Production Preview:** [yoloveo.netlify.app](https://yoloveo.netlify.app/)
 
 An editorial, high-speed digital catalog built for **YoloVeo**, an independent eyewear frames business operating through direct personal deliveries and WhatsApp-assisted sales.
 
